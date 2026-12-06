@@ -17,7 +17,7 @@ Proyecto individual de visión por computadora en Google Colab utilizando *trans
 - **Pruebas con imágenes nuevas:** predicciones correctas con altas confianzas (86% a 100%) en las imágenes de prueba evaluadas.
 
 ## Matriz de confusión
-![Uploading image.png…]()
+<img width="541" height="438" alt="image" src="https://github.com/user-attachments/assets/441ad767-4fe2-47e3-ac81-55caff70b74f" />
 
 
 ## Observaciones y posibles errores
