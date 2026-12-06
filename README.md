@@ -17,7 +17,8 @@ Proyecto individual de visión por computadora en Google Colab utilizando *trans
 - **Pruebas con imágenes nuevas:** predicciones correctas con altas confianzas (86% a 100%) en las imágenes de prueba evaluadas.
 
 ## Matriz de confusión
-![Matriz de confusión](matriz_confusion.png)
+![Uploading image.png…]()
+
 
 ## Observaciones y posibles errores
 - En la corrida actual no hubo errores en validación ni en las pruebas mostradas, aunque fondos muy cargados o con texturas parecidas al objeto pueden reducir ligeramente el porcentaje de confianza, y un conjunto de validación pequeño hace que la métrica dependa de la partición aleatoria.
